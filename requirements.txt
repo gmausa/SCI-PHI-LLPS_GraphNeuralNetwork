@@ -1,0 +1,26 @@
+# Loose dependency list. The pinned environment is in env/:
+#   env/environment.yml        conda env create -f env/environment.yml
+#   env/requirements.lock.txt  exact versions
+#   env/verify_env.py          run after every build
+# GPU builds and known issues: env/README.md.
+
+# Core
+pandas
+numpy
+scikit-learn
+openpyxl          # xlsx read support for pandas
+
+# Graph ML
+# Install torch first. The CPU build is enough. For a GPU, see env/README.md.
+torch
+torch_geometric    # >=2.3: no other packages required for basic use
+
+# Explainability
+shap
+captum
+
+# Optional: kappa and Omega, for the patterning feature set
+localcider
+
+# Optional: frozen ESM-2 embeddings as node features (llps/data/embeddings.py)
+transformers

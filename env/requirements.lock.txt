@@ -1,0 +1,139 @@
+# Exact versions of the llps-graph environment.
+#
+# Install into a fresh Python 3.11 environment:
+#   pip install --extra-index-url https://download.pytorch.org/whl/cpu \
+#       -r env/requirements.lock.txt
+#
+# For a GPU, leave out the CPU torch line, install the matching CUDA build of
+# torch first and then the rest (env/README.md).
+#
+# Check with: python env/verify_env.py
+#
+# graphein requires numpy<2 and shap 0.51 requires numpy>=2. numpy 1.26.4 is
+# installed (env/README.md, Known issues).
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# --- direct dependencies -----------------------------------------------------
+captum==0.9.0
+graphein==1.7.8
+localcider==0.1.21
+matplotlib==3.11.1
+numpy==1.26.4
+openpyxl==3.1.5
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.17.1
+shap==0.51.0
+torch-geometric==2.8.0.post1
+torch==2.13.0+cpu
+transformers==5.16.1
+
+# --- test suite --------------------------------------------------------------
+pytest==9.1.1
+
+# --- transitive dependencies (pinned for exact reproduction) -----------------
+Cython==3.3.0
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+PyYAML==6.0.3
+Pygments==2.21.0
+aiohappyeyeballs==2.7.1
+aiohttp==3.14.3
+aiosignal==1.4.0
+annotated-doc==0.0.5
+annotated-types==0.8.0
+anyio==4.14.2
+appdirs==1.4.4
+attrs==26.1.0
+beautifulsoup4==4.15.0
+biopandas==0.5.2
+biopython==1.88
+bioservices==1.16.0
+cachebox==5.2.3
+cattrs==26.1.0
+certifi==2026.7.22
+charset-normalizer==3.5.1
+click==8.5.0
+cloudpickle==3.1.2
+colorama==0.4.6
+colorlog==6.12.0
+contourpy==1.3.3
+cpdb-protein==0.2.0
+cycler==0.12.1
+deepdiff==9.1.0
+easydev==0.13.3
+et_xmlfile==2.0.0
+filelock==3.32.3
+fonttools==4.63.0
+frozenlist==1.8.0
+fsspec==2026.7.0
+gevent==26.8.0
+greenlet==3.5.5
+grequests==0.7.0
+h11==0.16.0
+hf-xet==1.6.0
+httpcore==1.0.9
+httpx==0.28.1
+huggingface_hub==1.29.0
+idna==3.19
+jaxtyping==0.3.11
+joblib==1.5.3
+kiwisolver==1.5.0
+line_profiler==4.2.0
+llvmlite==0.49.0
+loguru==0.7.3
+looseversion==1.1.2
+lxml==5.4.0
+markdown-it-py==4.2.0
+mdurl==0.1.2
+mmtf-python==1.1.3
+mpmath==1.3.0
+msgpack==1.2.2
+multidict==6.7.1
+multipledispatch==1.0.0
+narwhals==2.25.0
+networkx==3.6.1
+numba==0.67.0
+orderly-set==5.5.0
+packaging==26.3
+pexpect==4.9.0
+pillow==12.3.0
+platformdirs==4.11.5
+plotly==7.0.0
+propcache==0.5.2
+psutil==7.2.2
+ptyprocess==0.7.0
+pydantic==2.13.5
+pydantic_core==2.46.5
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+regex==2026.7.19
+requests-cache==1.3.3
+requests==2.34.2
+rich-click==1.9.8
+rich==15.0.0
+safetensors==0.8.0
+seaborn==0.13.2
+shellingham==1.5.4
+six==1.17.0
+slicer==0.0.8
+soupsieve==2.9.2
+sympy==1.14.0
+threadpoolctl==3.6.0
+tokenizers==0.23.1
+tqdm==4.70.0
+typer==0.27.1
+typing-inspection==0.4.4
+typing_extensions==4.16.0
+url-normalize==3.0.0
+urllib3==2.7.0
+wadler_lindig==0.1.7
+wget==3.2
+wrapt==1.17.3
+xarray==2026.7.0
+xmltodict==0.14.2
+xxhash==4.0.1
+yarl==1.24.5
+zope.event==6.2
+zope.interface==8.6

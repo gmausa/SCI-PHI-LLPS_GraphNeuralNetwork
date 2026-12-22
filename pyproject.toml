@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llps-graph"
+version = "0.1.0"
+description = "Explainable graph and classical models for peptide LLPS propensity"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+include = ["llps*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

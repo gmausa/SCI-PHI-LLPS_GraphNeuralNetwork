@@ -1,0 +1,24 @@
+{
+  "_comment": "Verification manifest for the held-out test set. The split itself is deliberately NOT committed -- publishing which peptides are held out would end its blindness. This file records enough to confirm a regenerated split is identical (seed + rule + checksum) without naming any peptide. Regenerate with: python scripts/make_holdout.py",
+  "seed": 20260831,
+  "rule": "one family per size stratum among families that contribute scramble negatives; independent negatives sampled proportionally",
+  "n_strata": 3,
+  "requested_test_fraction": 0.22,
+  "dataset_fingerprint": "07965f489fa5853f",
+  "split_checksum": "59631d1bbdf767c0",
+  "counts": {
+    "test": {
+      "n_peptides": 63,
+      "n_positives": 13,
+      "n_scrambles": 22,
+      "n_independent": 28,
+      "positive_fraction_of_all": 0.2203
+    },
+    "development": {
+      "n_peptides": 196,
+      "n_positives": 46,
+      "n_families": 10
+    },
+    "n_test_families": 3
+  }
+}

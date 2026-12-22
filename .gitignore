@@ -1,0 +1,53 @@
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# --- Virtual environments -------------------------------------------------
+# The conda env lives outside the repo. Not "env/": that is the tracked
+# environment directory.
+.venv/
+venv/
+
+# --- Jupyter --------------------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Generated outputs ----------------------------------------------------
+# Experiment runs are regenerable.
+results/
+checkpoints/
+outputs/
+runs/
+nohup.out
+*.log
+# Default output of scripts/export_figure_data.py when run without --out.
+# The figure data that matters lives in the paper's own folder.
+/manuscript/
+
+# --- Model and embedding caches -------------------------------------------
+# Local HF_HOME/TORCH_HOME and cached embeddings. The dataset xlsx stays tracked.
+.cache/
+hf_cache/
+*.npy
+*.npz
+
+# --- OS and editor --------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Secrets --------------------------------------------------------------
+.env
+*.pem
+
+# --- Held-out test set ----------------------------------------------------
+# The split names the held-out peptides, so it stays local and is regenerated
+# with scripts/make_holdout.py. data/holdout_manifest.json is committed: it
+# holds the seed, rule, dataset fingerprint and a checksum, and names no peptide.
+data/holdout_split.json
+# The evaluation log holds the test labels, so it would leak the split too.
+results/holdout_log.jsonl
